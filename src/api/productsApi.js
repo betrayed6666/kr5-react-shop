@@ -5,7 +5,7 @@ export async function requestJson(url, signal) {
   return response.json();
 }
 export async function getProducts(signal) {
-  const data = await requestJson("/products.json", signal);
+  const data = await requestJson("./products.json", signal);
   if (
     !Array.isArray(data) ||
     data.some(
